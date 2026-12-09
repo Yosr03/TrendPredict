@@ -129,9 +129,3 @@ Les labels de sentiment sont derives des notes clients.
 Les tendances detectees sont historiques et exploratoires.
 Les associations observees ne prouvent pas de causalite.
 Les clusters presentent une separation relativement faible.
-
-## Auteur
-
-Yosr Fourati
-IRM-3 - 2026
-Module : Fouille de donnees massives

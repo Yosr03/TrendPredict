@@ -1,0 +1,43 @@
+{
+  "name": "TrendPredict Premium",
+  "dataColors": [
+    "#243B64",
+    "#E9B44C",
+    "#168675",
+    "#C94B50",
+    "#688BC4",
+    "#8975B5",
+    "#A6B8CC",
+    "#D58C46",
+    "#507C83",
+    "#78869A"
+  ],
+  "background": "#F7F8FA",
+  "foreground": "#172544",
+  "tableAccent": "#E9B44C",
+  "good": "#168675",
+  "neutral": "#E9B44C",
+  "bad": "#C94B50",
+  "textClasses": {
+    "title": {
+      "fontFace": "Segoe UI Semibold",
+      "fontSize": 16,
+      "color": "#172544"
+    },
+    "label": {
+      "fontFace": "Segoe UI",
+      "fontSize": 11,
+      "color": "#526078"
+    },
+    "callout": {
+      "fontFace": "Segoe UI Semibold",
+      "fontSize": 30,
+      "color": "#172544"
+    },
+    "header": {
+      "fontFace": "Segoe UI Semibold",
+      "fontSize": 12,
+      "color": "#172544"
+    }
+  }
+}

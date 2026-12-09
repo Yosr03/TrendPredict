@@ -1,0 +1,10 @@
+{
+    "corpus_size": 40761,
+    "tfidf_features": 9387,
+    "svd_components": 50,
+    "svd_explained_variance": 0.2538603026746295,
+    "best_k": 10,
+    "kmeans_silhouette": 0.12503696427309915,
+    "cah_silhouette": 0.09089539979743833,
+    "evaluation_sample_size": 2500
+}

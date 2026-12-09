@@ -1,0 +1,2 @@
+model,representation,text_version,evaluation_set,accuracy,precision_macro,recall_macro,f1_macro,f1_weighted
+Logistic_Regression,TFIDF_bigram,stemmed_text,test,0.8000735925426223,0.6564782686687258,0.6860610604087781,0.6637802189263339,0.8177086146698741

@@ -1,0 +1,10 @@
+actual,predicted,count
+negative,negative,1772
+negative,neutral,330
+negative,positive,73
+neutral,negative,259
+neutral,neutral,280
+neutral,positive,170
+positive,negative,233
+positive,neutral,565
+positive,positive,4471

@@ -1,0 +1,12 @@
+{
+    "corpus_size": 40761,
+    "assigned_reviews": 40592,
+    "best_n_topics": 5,
+    "validation_perplexity": 587.6259886372029,
+    "vocabulary_size": 3489,
+    "rising_topic_months": 17,
+    "declining_topic_months": 17,
+    "trend_threshold_pp": 2,
+    "minimum_month_reviews": 100,
+    "minimum_topic_reviews": 20
+}

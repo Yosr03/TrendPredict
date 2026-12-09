@@ -1,0 +1,14 @@
+{
+    "initial_reviews": 99224,
+    "reviews_after_deduplication": 99224,
+    "reviews_with_comment": 40950,
+    "removed_empty_after_cleaning": 189,
+    "final_nlp_corpus": 40761,
+    "average_word_count": 11.62,
+    "stopwords_count": 204,
+    "sentiment_distribution": {
+        "positive": 26345,
+        "negative": 10874,
+        "neutral": 3542
+    }
+}

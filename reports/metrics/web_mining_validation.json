@@ -1,0 +1,9 @@
+{
+    "total_reviews": 99224,
+    "web_mining_reviews": 40761,
+    "reviews_with_cluster": 40761,
+    "reviews_with_topic": 40592,
+    "test_predictions": 8153,
+    "duplicate_review_keys": 0,
+    "validation_status": "PASS"
+}

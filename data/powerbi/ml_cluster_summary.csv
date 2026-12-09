@@ -1,0 +1,11 @@
+﻿cluster_id,review_count,average_rating,negative_rate,positive_rate,keywords
+0,2798,1.826661901358113,0.7512508934953538,0.14438884917798428,"recebi, não recebi, recebi produto, não, produto, ainda, ainda não, nao recebi, nao, agora, dia, momento"
+1,12255,4.2811913504691965,0.11089351285189719,0.8217054263565892,"produto, ótimo, excelente, tudo, otimo, qualidade, ok, boa, chegou, entregue, prazo, dentro"
+2,4675,4.726844919786096,0.022245989304812835,0.9505882352941176,"antes, antes prazo, prazo, chegou, chegou antes, produto, bem, entregue antes, bem antes, entregue, produto chegou, entrega"
+3,2372,4.610455311973019,0.049325463743676225,0.9186340640809444,"recomendo, super recomendo, super, produto, bom, bom recomendo, todos, recomendo todos, loja, recomendo loja, produto recomendo, recomendo produto"
+4,2384,3.735738255033557,0.2520973154362416,0.6640100671140939,"lannister, sempre, comprar, lojas, site, lojas lannister, compro, obrigado, produtos, sem, nunca, top"
+5,2549,4.429972538250294,0.03334641035700275,0.8662220478619066,"bom, produto bom, bom produto, produto, bom atendimento, atendimento, preço, tudo bom, bom preço, prazo, material, chegou"
+6,3567,4.0824222035323805,0.15951780207457247,0.7597420801794225,"entrega, rápida, entrega rápida, produto, prazo, entrega super, super, entrega prazo, super rápida, prazo entrega, rapida, rápida produto"
+7,4716,2.1853265479219677,0.6278625954198473,0.20441051738761662,"veio, comprei, produto, produto veio, recebi, apenas, dois, não, pedido, outro, produtos, duas"
+8,1470,4.056462585034014,0.1414965986394558,0.7612244897959184,"gostei, gostei produto, não gostei, produto, não, recomendo, bom, entrega, bom gostei, gostei recomendo, gostei bastante, bastante"
+9,3975,1.9640251572327043,0.6963522012578617,0.1670440251572327,"não, produto não, produto, não entregue, ainda, não chegou, entregue, ainda não, chegou, produto ainda, compra, correios"

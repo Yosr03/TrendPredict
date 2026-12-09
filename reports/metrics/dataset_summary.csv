@@ -1,0 +1,10 @@
+dataset,rows,columns,duplicates,size_mb
+olist_customers_dataset.csv,99441,5,0,9.03
+olist_geolocation_dataset.csv,1000163,5,261831,61.27
+olist_order_items_dataset.csv,112650,7,0,15.44
+olist_order_payments_dataset.csv,103886,5,0,5.78
+olist_order_reviews_dataset.csv,99224,7,0,14.45
+olist_orders_dataset.csv,99441,8,0,17.65
+olist_products_dataset.csv,32951,9,0,2.38
+olist_sellers_dataset.csv,3095,4,0,0.17
+product_category_name_translation.csv,71,2,0,0.0

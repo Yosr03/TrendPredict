@@ -2,8 +2,7 @@
 
 ## Web Mining & Market Intelligence
 
-Projet academique - Fouille de donnees massives - IRM-3
-Auteur : Yosr Fourati - 2026
+Projet academique
 
 ## Presentation
 
